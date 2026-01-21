@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="LinkedListStudent">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/PriorityQueue/dist/LinkedListStudent.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
